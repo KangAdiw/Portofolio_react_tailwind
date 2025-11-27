@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer utilities {
+  /* Definisi Keyframes (Gerakannya) */
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+
+  /* Class untuk memanggil animasi */
+  .animate-blob {
+    animation: blob 7s infinite;
+  }
+
+  /* Class untuk delay (agar blob kedua geraknya tidak barengan) */
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+
+  /* Animasi Baru: Scroll untuk Marquee */
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-scroll {
+    animation: scroll 20s linear infinite;
+  }
+
+  /* Agar saat di-hover animasinya berhenti (opsional, bagus untuk UX) */
+  .animate-scroll:hover {
+    animation-play-state: paused;
+  }
+}

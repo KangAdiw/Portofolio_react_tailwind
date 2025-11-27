@@ -1,0 +1,21 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FB923C;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <g transform="translate(40, 40) scale(1.2)">
+    <path d="M60 10 L10 50 L60 90" stroke="url(#gradOrange)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 50 L100 10 M60 50 L100 90" stroke="url(#gradOrange)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="40" y1="95" x2="80" y2="5" stroke="url(#gradOrange)" stroke-width="8" opacity="0.6" stroke-linecap="round"/>
+  </g>
+
+  <text x="170" y="100" font-family="monospace" font-weight="bold" font-size="32" fill="#1F2937" text-anchor="start">
+    kang
+  </text>
+    <text x="170" y="135" font-family="monospace" font-weight="bold" font-size="32" fill="url(#gradOrange)" text-anchor="start">
+    coding_
+  </text>
+</svg>

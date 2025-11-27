@@ -1,0 +1,10 @@
+<svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M150 25L258.25 87.5V212.5L150 275L41.75 212.5V87.5L150 25Z" fill="#0F172A" stroke="#38BDF8" stroke-width="8"/>
+  
+  <path d="M100 120L140 150L100 180" stroke="#38BDF8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="155" y1="180" x2="200" y2="180" stroke="#38BDF8" stroke-width="12" stroke-linecap="round"/>
+  
+  <text x="150" y="260" font-family="'Segoe UI', Roboto, Helvetica, sans-serif" font-weight="bold" font-size="24" fill="#0F172A" text-anchor="middle" dy=".3em">
+      <tspan fill="#0F172A">KANG</tspan> <tspan fill="#38BDF8">CODING</tspan>
+  </text>
+</svg>
